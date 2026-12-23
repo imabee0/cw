@@ -1,5 +1,8 @@
 [advisories]
-ignore = []
+ignore = [
+    { id = "RUSTSEC-2026-0543", reason = "chrono unmaintained; tracked separately from toolchain audit" },
+    { id = "RUSTSEC-2026-0706", reason = "cw does not call git2::DiffBinaryFile::data(); git2 0.22.0 within 3-day cooldown" },
+]
 
 [licenses]
 # Exactly the licenses the current dependency tree uses (an OR expression is
@@ -12,3 +15,7 @@ private = { ignore = true }
 
 [bans]
 multiple-versions = "warn"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

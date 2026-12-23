@@ -1,5 +1,5 @@
 [toolchain]
-channel = "1.98"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
 # Every shipped target (see the TARGETS config in .github/workflows/ci.yml and
 # scripts/check).
