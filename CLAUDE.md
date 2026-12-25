@@ -80,5 +80,5 @@ Flat `src/*.rs` plus one `src/tui/` submodule, binary-only crate, no `lib.rs`. T
 
 ## Standards exceptions
 
-- **This repo's own source is hosted on GitHub** (`imabee0/cw`, public, ruleset + auto-merge on `main`) instead of the house Gitea-only default (global CLAUDE.md § Structure and forge). Explicit, repeated user direction for this one project. Do not migrate this to Gitea without the same explicit direction.
+- **This repo is hosted on GitHub** (`imabee0/cw`, public), with a ruleset and auto-merge on `main`.
 - **`.github/workflows/ci.yml` is the only Actions workflow,** hand-written (no cargo-dist, no release-plz). Third-party actions in it are SHA-pinned with a version comment; tools come from `taiki-e/install-action`, never `cargo install`; no `RUSTFLAGS` or linker settings in the workflow (they belong in `.cargo/config.toml`).
